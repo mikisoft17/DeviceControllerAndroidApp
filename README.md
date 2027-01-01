@@ -45,7 +45,7 @@ Devices reconnect by themselves. Android handles about 7 Bluetooth connections a
 
 ## Installation
 
-1. Download `DeviceController-<version>-release.apk` from the [Releases](../../../releases) page. Controller releases are tagged `controller-v<version>`.
+1. Download `DeviceController-<version>-release.apk` from the [Releases](https://github.com/mikisoft17/DeviceControllerAndroidApp/releases) page. Controller releases are tagged `controller-v<version>`.
 2. Open it on the phone. Android asks to allow installing apps from this source (your browser or file manager); allow it.
 3. Google Play Protect may warn that the app is from an unknown developer. Choose to install anyway.
 
