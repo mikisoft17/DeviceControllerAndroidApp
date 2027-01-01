@@ -2,7 +2,7 @@
 
 Android app for controlling several airsoft devices at once from screens of widgets: mines, action cameras, tracers and USB cameras. It is meant mostly for landscape use, with the phone mounted or held during a game.
 
-Device Controller doesn't update firmware or change advanced settings. [Device Configurator](../README.md) does that for MIKIsoft devices.
+Device Controller doesn't update firmware or change advanced settings. [Device Configurator](https://github.com/mikisoft17/DeviceConfiguratorAndroidApp) does that for MIKIsoft devices.
 
 ## Supported devices
 
